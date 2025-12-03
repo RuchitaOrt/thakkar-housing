@@ -1,0 +1,15 @@
+{
+    "environment": "development",
+    "version": "1",
+    "development": {
+      
+        "hostUrl":"https://thcapi.onerooftechnologies.com/",
+        "timeout": 120,
+        "retry": 3
+    },
+    "production": {
+        "hostUrl": "https://thcapi.onerooftechnologies.com/",
+        "timeout": 120,
+        "retry": 3
+    }
+}
